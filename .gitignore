@@ -1,0 +1,9 @@
+# Dependências instaladas no computador
+node_modules/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key

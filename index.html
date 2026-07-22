@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SPC SEG — Sistema para Cotação de Seguros."
+    />
+    <title>SPC SEG | Sistema para Cotação de Seguros</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --fundo: #0d1110;
+        --superficie: #151c19;
+        --texto: #f1f5f2;
+        --texto-suave: #b8c3bc;
+        --verde: #52c878;
+        --borda: #2a3a30;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: var(--fundo);
+        color: var(--texto);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      main {
+        width: min(100%, 390px);
+        padding: 24px;
+      }
+
+      section {
+        padding: 40px 24px;
+        text-align: center;
+        background: var(--superficie);
+        border: 1px solid var(--borda);
+        border-radius: 20px;
+      }
+
+      .marca {
+        margin: 0 0 10px;
+        color: var(--verde);
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.25rem, 12vw, 3.25rem);
+        line-height: 1;
+        letter-spacing: -0.06em;
+      }
+
+      .significado {
+        margin: 16px 0 0;
+        color: var(--texto-suave);
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      .promessa {
+        margin: 32px 0 0;
+        font-size: 1.38rem;
+        font-weight: 700;
+        line-height: 1.35;
+      }
+
+      .detalhe {
+        width: 44px;
+        height: 4px;
+        margin: 30px auto 0;
+        border-radius: 99px;
+        background: var(--verde);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <p class="marca">SISTEMA PARA COTAÇÃO DE SEGUROS</p>
+        <h1>SPC SEG</h1>
+        <p class="significado">Uma forma simples de organizar pedidos de seguro de automóvel.</p>
+        <p class="promessa">
+          Reduza o cadastro manual de cotações e tenha mais tempo para atender seus clientes.
+        </p>
+        <div class="detalhe" aria-hidden="true"></div>
+      </section>
+    </main>
+  </body>
+</html>
